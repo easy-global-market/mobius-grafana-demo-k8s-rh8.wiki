@@ -11,3 +11,11 @@
 * Get shell into the container
 
 `kubectl exec -it mosquitto -- /bin/sh`
+
+* Create ConfigMap from a file 
+
+`kubectl create configmap mysql-init-db --from-file=./data/mobiusdb.sql`
+
+* Dump ConfigMap into a yaml file (then `kubectl apply` it as any other config file)
+
+`kubectl get configmaps mysql-init-db -o yaml > mysql-configmap.yml`
