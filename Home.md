@@ -7,3 +7,7 @@
 * Get pods
 
 `kubectl get pods`
+
+* Get shell into the container
+
+`kubectl exec -it mosquitto -- /bin/sh`
